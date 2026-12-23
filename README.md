@@ -19,6 +19,8 @@ An approval is tied to the action and its parameters, works once and expires aft
 |---|---|
 | [`examples/approval-gate-mcp`](examples/approval-gate-mcp) | The approval gate as an MCP server, in Python |
 | [`examples/agent-orchestra`](examples/agent-orchestra) | The same gate inside a small multi-agent loop: limited capacity, a separate reviewer and a log that shows edits. Models are simulated |
+| [`examples/no-lost-leads`](examples/no-lost-leads) | A form handler that only says "sent" when the request was really saved. JavaScript, no dependencies |
+| [`examples/i18n-gaps`](examples/i18n-gaps) | Finds text that was never translated, in language files and in finished pages. JavaScript, no dependencies |
 
 ## Install and run
 
@@ -35,9 +37,16 @@ cd examples/agent-orchestra
 python demo.py
 ```
 
+The two JavaScript libraries need only Node 20 or later:
+
+```bash
+cd examples/no-lost-leads   # or examples/i18n-gaps
+npm run example
+```
+
 ## Tests
 
-Run `python -m pytest -q` inside each folder. They cover what matters: not approved, approved once, changed text, expired approval, unknown id, and the full flow with a person approving in the middle.
+Run `python -m pytest -q` inside each Python folder and `npm test` inside each JavaScript one. For the approval gate they cover what matters: not approved, approved once, changed text, expired approval, unknown id, and the full flow with a person approving in the middle.
 
 ## Limits
 

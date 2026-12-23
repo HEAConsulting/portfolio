@@ -1,0 +1,6 @@
+{
+  "nav": { "home": "Accueil", "blog": "Blog" },
+  "hero": { "title": "Fresh bread, baked every morning", "cta": "Commander pour demain" },
+  "cart": { "count": "Vous avez {num} pains dans votre panier" },
+  "steps": ["Choisissez votre pain", "Choisissez une heure"]
+}

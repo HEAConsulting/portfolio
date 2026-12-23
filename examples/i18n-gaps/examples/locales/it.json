@@ -1,0 +1,6 @@
+{
+  "nav": { "home": "Home", "blog": "Blog" },
+  "hero": { "title": "Pane fresco, sfornato ogni mattina", "cta": "Ordina per domani" },
+  "cart": { "count": "Hai {n} pagnotte nel cestino", "empty": "Il tuo cestino è vuoto" },
+  "steps": ["Scegli il pane", "Scegli un orario", "Vieni a prenderlo"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "i18n-gaps",
+  "version": "0.1.0",
+  "description": "Finds text that was never translated, in your language files and in the pages people see.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "bin": { "i18n-gaps": "./src/cli.js" },
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "example": "node src/cli.js examples/locales --source en --pages examples/pages" },
+  "license": "MIT"
+}

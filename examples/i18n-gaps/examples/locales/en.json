@@ -1,0 +1,6 @@
+{
+  "nav": { "home": "Home", "blog": "Blog" },
+  "hero": { "title": "Fresh bread, baked every morning", "cta": "Order for tomorrow" },
+  "cart": { "count": "You have {n} loaves in your basket", "empty": "Your basket is empty" },
+  "steps": ["Choose your bread", "Pick a time", "Come and get it"]
+}

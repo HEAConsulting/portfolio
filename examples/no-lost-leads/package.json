@@ -1,0 +1,11 @@
+{
+  "name": "no-lost-leads",
+  "version": "0.1.0",
+  "description": "A form handler that only says \"sent\" when the request was really saved.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "example": "node examples/demo.js" },
+  "license": "MIT"
+}
